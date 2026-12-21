@@ -25,6 +25,8 @@ Safety: patch-test one drop on your inner forearm, wait 24 hours before wearing,
 def main() -> None:
     assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
     assert 6 + 7 + 7 + 80 == 100
+    assert (3 + 3, 4 + 3, 3 + 2 + 2) == (6, 7, 7)  # whole-gram pyramid
+    assert "whole grams only" in ENTRY and "0.1g" not in ENTRY
     assert "Macerate 14 days" in ENTRY
     assert "patch-test" in ENTRY and "24 hours" in ENTRY
     for note in ("coffee", "almond", "tuberose", "jasmine sambac",
